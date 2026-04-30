@@ -1,0 +1,6 @@
+# Thara - Required Libraries
+# All libraries used are part of Python's standard library.
+# No additional installation is needed.
+
+# collections - used for Counter (trend ranking)
+# re - used for text cleaning (regular expressions)
