@@ -1,4 +1,4 @@
-# Thara (ثراء) — Emirati Fashion AI Analyzer
+# Thara: Emirati Fashion AI Analyzer
 
 > *"The Arab world remains underrepresented in the global fashion industry — not for lack of talent, but for lack of tools. Thara is a step toward changing that."*
 > — Mahra Al Ali
